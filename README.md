@@ -1,72 +1,42 @@
-# Francesco Lorè — AI Engineer | Python | Generative AI | Cloud
+# Francesco Lorè — AI Engineer | Document AI e RAG in produzione
 
-AI Engineer with 4+ years of experience building AI systems, developer tools, and backend services using Python, cloud platforms, and modern machine learning frameworks.
+AI Engineer based in Bari, Italy. I work on systems that read business documents, pull out the information that matters and answer questions about them. The part I care about most is the less visible one: making them keep working after the demo.
 
-My work focuses on real-world AI applications, including LLM-based assistants, agent systems, automation pipelines, and modular Python frameworks for scalable software architectures.
+I started in data analysis (PwC), moved to AI development and architecture (Lutech) and today work on generative AI and document automation on Azure.
 
-I enjoy designing systems that combine AI, backend development, and data engineering.
+The repositories here are personal and learning projects, built in my spare time on my own accounts. None of them contains code or data from my employers or their clients.
 
-## ⚡ Tech Stack
+## Tech stack
 
-**Languages**
-Python • SQL • Bash • JavaScript
+**Day-to-day**
+Python • FastAPI • Azure OpenAI • Azure AI Search • Azure Functions • LangChain
 
-**AI / ML / LLM**
-OpenAI • LangChain • RAG • Agents • Embeddings
-PyTorch • Scikit-learn • Pandas • NumPy
+**Also used in production**
+AWS (Lex, Lambda, DynamoDB, Transcribe) • Cosmos DB • REST APIs • PyMuPDF • locally hosted LLMs
 
-**Backend & APIs**
-FastAPI • REST APIs • Async Python • Microservices
+**Data**
+SQL • Pandas • Alteryx • Tableau
 
-**Cloud & DevOps**
-AWS • Docker • Linux • Git • CI/CD
+## Repositories worth a look
 
-**Data & Automation**
-ETL • Data Pipelines • Process Automation • Web scraping
+* [personal-aichat](https://github.com/lf-data/personal-aichat): a private Telegram assistant with LangChain agents and a toolbox of actions
+* [ai-chat-chainlit](https://github.com/lf-data/ai-chat-chainlit): a Chainlit chat with audio, web search and user authentication
+* [streamgraph](https://github.com/lf-data/streamgraph): a small Python library to chain function nodes into parallel pipelines
 
-## 🧠 Projects & Interests
+## Background
 
-I build projects related to:
+* MSc in Data Analytics for Business, Università Cattolica del Sacro Cuore (Milan)
+* BSc in Economics, Università degli Studi di Bari
+* GitHub Copilot certification (2025)
 
-* LLM chat assistants
-* Agent-based AI systems
-* Python libraries for workflow orchestration
-* Backend services for AI applications
-* Automation tools and data pipelines
-* Cloud-deployed AI services
+## About me
 
-Some of my repositories include:
+Former competitive swimmer for 10 years. Sport taught me consistency, which helps a lot with systems that have to work every day, not just once.
 
-* AI chat assistants with tools, memory, and external integrations
-* Telegram / Web AI bots powered by LLMs
-* Modular Python frameworks for processing pipelines
-* Experimental AI applications and developer utilities
+## Contact
 
-## 🎓 Background
+Website → [francescolore.it](https://francescolore.it)
 
-* MSc in Data Science — Milan
-* BSc in Economics
-* 4+ years experience in AI, software development, and automation
-
-## 🏊 About me
-
-Former competitive swimmer for 10 years.
-Sports taught me discipline, consistency, and how to perform under pressure — skills that I bring into engineering.
-
-## 🤝 Open to collaborations
-
-Interested in working on challenging projects related to:
-
-* AI Engineering
-* Generative AI / LLM systems
-* Python backend development
-* Cloud architectures
-* Automation platforms
-
-## 📫 Contact
-
-GitHub → [https://github.com/lf-data](https://github.com/lf-data)
-
-LinkedIn → [https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/francesco-lore/)
+LinkedIn → [linkedin.com/in/francesco-lore](https://www.linkedin.com/in/francesco-lore/)
 
 Email → [flore9819@gmail.com](mailto:flore9819@gmail.com)
